@@ -4,7 +4,7 @@ I'm a student interested in **Artificial Intelligence, Machine Learning, and Sof
 
 I'm currently building my foundations in Python and ML and documenting my progress through projects, experiments, and open-source work.
 
-## What I'm Learning
+# What I'm Learning
 
 - Python
 - Git & GitHub
@@ -15,7 +15,7 @@ I'm currently building my foundations in Python and ML and documenting my progre
 - Hugging Face
 - AI Research
 
-## My Journey
+# My Journey
 
 ```text
 Python
