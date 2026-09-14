@@ -1,10 +1,10 @@
-Hi, I'm Aarav 👋
+# Hi, I'm Aarav 👋
 
 I'm a student interested in **Artificial Intelligence, Machine Learning, and Software Engineering**.
 
 I'm currently building my foundations in Python and ML and documenting my progress through projects, experiments, and open-source work.
 
-# What I'm Learning
+## What I'm Learning
 
 - Python
 - Git & GitHub
@@ -15,9 +15,8 @@ I'm currently building my foundations in Python and ML and documenting my progre
 - Hugging Face
 - AI Research
 
-# My Journey
+## My Journey
 
-```text
 Python
    ↓
 Software Projects
@@ -29,3 +28,19 @@ Deep Learning
 AI Research
    ↓
 Open-Source AI
+
+Current Projects
+
+🚧 Building my first projects and learning in public.
+
+Long-Term Goal
+
+Build useful AI/ML systems that are:
+
+technically rigorous
+reproducible
+open-source where possible
+publicly accessible
+Interests
+
+AI • Machine Learning • Computer Vision • Multimodal AI • Open Source
