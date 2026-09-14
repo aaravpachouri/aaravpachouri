@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Aarav 👋
 
-<!--
-**aaravpachouri/aaravpachouri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student interested in **Artificial Intelligence, Machine Learning, and Software Engineering**.
 
-Here are some ideas to get you started:
+I'm currently building my foundations in Python and ML and documenting my progress through projects, experiments, and open-source work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Learning
+
+- Python
+- Git & GitHub
+- Data Science
+- Machine Learning
+- Deep Learning
+- PyTorch
+- Hugging Face
+- AI Research
+
+## My Journey
+
+```text
+Python
+   ↓
+Software Projects
+   ↓
+Machine Learning
+   ↓
+Deep Learning
+   ↓
+AI Research
+   ↓
+Open-Source AI
