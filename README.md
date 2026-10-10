@@ -29,10 +29,18 @@ AI Research
    ↓
 Open-Source AI
 
-Current Projects
+## 🚀 Featured Project
 
-🚧 Building my first projects and learning in public.
+### 🛡️ [ScamShield — AI-Assisted Scam Detection](https://github.com/aaravpachouri/ScamShield)
 
+Built and deployed a cybersecurity platform that analyses suspicious messages and URLs, identifies potential scam indicators, and explains safer next steps.
+
+- **Frontend:** React, TypeScript, Vite
+- **Backend:** Python, FastAPI
+- **AI:** Gemini API / Ollama, depending on configuration
+- **Live demo:** [Try ScamShield](https://scam-shield-lyart-pi.vercel.app/)
+
+Currently exploring AI engineering, machine learning, and practical applications of technology to real-world problems.
 Long-Term Goal
 
 Build useful AI/ML systems that are:
