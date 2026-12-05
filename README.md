@@ -1,54 +1,23 @@
 # Hi, I'm Aarav 👋
 
-I'm a student interested in **Artificial Intelligence, Machine Learning, and Software Engineering**.
+I'm a student from India building AI and machine learning projects end to end: data, models, backends, and the interfaces people actually use. I care about honest evaluation, so each README below says what works and what doesn't yet.
 
-I'm currently building my foundations in Python and ML and documenting my progress through projects, experiments, and open-source work.
+## Featured projects
 
-## What I'm Learning
+| Project | What it is | Main language |
+|---|---|---|
+| [**Jarvis-MultiAgent**](https://github.com/aaravpachouri/Jarvis-MultiAgent) | A command center where ten specialist agents (research, code analysis, planning, memory and more) split a request and return one answer. Works offline, with an optional language model. CI on Ubuntu and Windows, 800+ automated tests. | Python |
+| [**AirAware-India**](https://github.com/aaravpachouri/AirAware-India) | Next-day air-quality forecasting for Indian cities with a Streamlit dashboard. Beats a "tomorrow = today" baseline on the historical test, and the README states plainly where it does not. | Python |
+| [**RAG-Model**](https://github.com/aaravpachouri/RAG-Model) | Ask questions over your own PDF notes, fully local. Shows the retrieved passages with page references and refuses questions the notes can't support. | Python |
+| [**ScamShield**](https://github.com/aaravpachouri/ScamShield) | Inspect suspicious messages and URLs, see why they were flagged, and get safer next steps. [Live demo](https://scam-shield-lyart-pi.vercel.app/). | Python, React |
+| [**PLAYFORGE**](https://github.com/aaravpachouri/PLAYFORGE) | A fitness-gaming and habit-tracking app with quests, XP and nutrition planning. [Live app](https://playforge-aaravpachouri.vercel.app). | TypeScript |
 
-- Python
-- Git & GitHub
-- Data Science
-- Machine Learning
-- Deep Learning
-- PyTorch
-- Hugging Face
-- AI Research
+More: [InboxMind](https://github.com/aaravpachouri/InboxMind) (AI-assisted Gmail workspace for small businesses) and [JARVIS-X](https://github.com/aaravpachouri/JARVIS-X) (modular desktop AI agent).
 
-## My Journey
+## Tech I work with
 
-Python
-   ↓
-Software Projects
-   ↓
-Machine Learning
-   ↓
-Deep Learning
-   ↓
-AI Research
-   ↓
-Open-Source AI
+Python, TypeScript, React, FastAPI, Streamlit, sentence-transformers, ChromaDB, Ollama, Git and GitHub Actions. Learning PyTorch.
 
-## 🚀 Featured Project
+## Interests
 
-### 🛡️ [ScamShield — AI-Assisted Scam Detection](https://github.com/aaravpachouri/ScamShield)
-
-Built and deployed a cybersecurity platform that analyses suspicious messages and URLs, identifies potential scam indicators, and explains safer next steps.
-
-- **Frontend:** React, TypeScript, Vite
-- **Backend:** Python, FastAPI
-- **AI:** Gemini API / Ollama, depending on configuration
-- **Live demo:** [Try ScamShield](https://scam-shield-lyart-pi.vercel.app/)
-
-Currently exploring AI engineering, machine learning, and practical applications of technology to real-world problems.
-Long-Term Goal
-
-Build useful AI/ML systems that are:
-
-technically rigorous
-reproducible
-open-source where possible
-publicly accessible
-Interests
-
-AI • Machine Learning • Computer Vision • Multimodal AI • Open Source
+AI engineering, machine learning, retrieval, multi-agent systems, open source.
